@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Handmade Pakistan</title>
+    <meta
+      name="description"
+      content="A warm and elegant Pakistani handmade products website celebrating artisan craft from across the country."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="#top">Handmade Pakistan</a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#shop">Collection</a>
+          <a href="#story">Our Story</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="btn btn-ghost" href="#shop">Shop now</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy fade-in">
+            <p class="eyebrow">Pakistan ki dastkari</p>
+            <h1>Haath se banaye gaye khubsurat products, jahan har piece mein kahani ho.</h1>
+            <p class="hero-text">
+              Discover handcrafted treasures inspired by Multan pottery, Kashmiri embroidery, Sindhi block prints, and the quiet elegance of Pakistani artistry.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#shop">Explore collection</a>
+              <a class="btn btn-secondary" href="#story">Know our story</a>
+            </div>
+            <ul class="hero-highlights">
+              <li>100% handmade</li>
+              <li>Locally inspired</li>
+              <li>Gift-ready beauty</li>
+            </ul>
+          </div>
+
+          <div class="hero-card fade-in">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <p class="eyebrow alt">This week's spotlight</p>
+              <h3>Hand-stitched dupattas and earthy ceramic accents.</h3>
+              <div class="mini-metrics">
+                <div>
+                  <strong>20+</strong>
+                  <span>Artisans</span>
+                </div>
+                <div>
+                  <strong>4 regions</strong>
+                  <span>Craft roots</span>
+                </div>
+                <div>
+                  <strong>24 hrs</strong>
+                  <span>Support</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="shop">
+        <div class="container">
+          <div class="section-heading fade-in">
+            <p class="eyebrow">Featured collection</p>
+            <h2>Pieces made with love, patience, and tradition.</h2>
+          </div>
+          <div class="card-grid">
+            <article class="product-card fade-in">
+              <div class="product-icon">🪔</div>
+              <h3>Blue Pottery</h3>
+              <p>Hand-glazed ceramic glow from the rich traditions of Multan.</p>
+              <button class="btn btn-small add-to-basket" data-name="Blue Pottery">Add to basket</button>
+            </article>
+            <article class="product-card fade-in">
+              <div class="product-icon">🧵</div>
+              <h3>Embroidery Set</h3>
+              <p>Delicate threadwork inspired by Kashmir and Sindh.</p>
+              <button class="btn btn-small add-to-basket" data-name="Embroidery Set">Add to basket</button>
+            </article>
+            <article class="product-card fade-in">
+              <div class="product-icon">🎨</div>
+              <h3>Block Print Wrap</h3>
+              <p>Soft cotton wraps with bold, timeless motifs.</p>
+              <button class="btn btn-small add-to-basket" data-name="Block Print Wrap">Add to basket</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="story">
+        <div class="container story-grid">
+          <div class="fade-in">
+            <p class="eyebrow">Our story</p>
+            <h2>Crafting beauty that carries culture forward.</h2>
+            <p>
+              We work with artisans from across Pakistan to share handmade pieces that feel personal, meaningful, and rooted in place.
+            </p>
+            <a class="text-link" href="#contact">Connect with us</a>
+          </div>
+          <div class="story-panel fade-in">
+            <div class="panel-item">
+              <span>01</span>
+              <p>Each item is shaped by hands, not machines.</p>
+            </div>
+            <div class="panel-item">
+              <span>02</span>
+              <p>We celebrate regional craft traditions with respect.</p>
+            </div>
+            <div class="panel-item">
+              <span>03</span>
+              <p>Every order supports skilled makers and their families.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-wrap">
+          <div class="contact-copy fade-in">
+            <p class="eyebrow">Let’s connect</p>
+            <h2>Tell us what you’re looking for.</h2>
+            <p>We’d love to help you find a handmade piece that feels special for your home, gift, or celebration.</p>
+          </div>
+          <form class="contact-form fade-in" id="contactForm">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" placeholder="Tell us about your favorite craft" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send inquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="basket-pill">Basket: <span id="basketCount">0</span></div>
+
+    <footer class="site-footer">
+      <div class="container footer-bar">
+        <p>© <span id="year"></span> Handmade Pakistan. All rights reserved.</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
